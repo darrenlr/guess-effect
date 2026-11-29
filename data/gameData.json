@@ -1,4 +1,85 @@
 [
+  {
+    "date": "2026-11-29",
+    "region": "NA",
+    "releaseDate": "2011-11-01",
+    "title": "Sonic Generations",
+    "hints": {
+      "publisher": ["Sega"],
+      "developer": ["Sonic Team"],
+      "genre": ["Platform"],
+      "platforms": ["PlayStation 3", "Xbox 360"],
+      "modes": ["Single-player"],
+      "engine": "Hedgehog Engine",
+      "metacritic": 77,
+      "plot": "During a birthday party for the blue hedgehog, a mysterious creature called the Time Eater tears holes in time, dragging him and his friends into a white void and scattering them across history. Both his modern self and his younger classic self must race through remastered stages from twenty years of his adventures, rescuing his captured friends and unmasking the enemy behind the disaster."
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "region": "NA",
+    "releaseDate": "2013-08-20",
+    "title": "Saints Row IV",
+    "hints": {
+      "publisher": ["Deep Silver"],
+      "developer": ["Volition"],
+      "genre": ["Action-Adventure", "Open World"],
+      "platforms": ["PlayStation 3", "Xbox 360", "PC"],
+      "modes": ["Single-player", "Co-op"],
+      "engine": null,
+      "metacritic": 86,
+      "plot": "After rising from gang leader to President of the United States, the player watches the alien emperor Zinyak invade Earth and trap the entire crew inside a simulated version of Steelport. Armed with superhuman powers granted by hacking the simulation, the President must rescue crewmates, take down Zinyak's virtual world piece by piece, and break out to save humanity."
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "region": "NA",
+    "releaseDate": "2010-05-18",
+    "title": "Split/Second",
+    "hints": {
+      "publisher": ["Disney Interactive Studios"],
+      "developer": ["Black Rock Studio"],
+      "genre": ["Racing"],
+      "platforms": ["PlayStation 3", "Xbox 360", "PC"],
+      "modes": ["Single-player", "Multiplayer"],
+      "engine": null,
+      "metacritic": 84,
+      "plot": "Contestants in a made-for-television reality show race through a purpose-built city rigged with explosives and collapsible set pieces, competing across a season to be crowned champion. Drivers build power by drifting, drafting, and jumping, then spend it to trigger devastating events that reshape the track and wreck their rivals, while the show's producer pushes the stakes higher with every episode."
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "region": "EU",
+    "releaseDate": "2006-04-21",
+    "title": "Rogue Trooper",
+    "hints": {
+      "publisher": ["Eidos Interactive"],
+      "developer": ["Rebellion"],
+      "genre": ["Third-Person Shooter", "Stealth"],
+      "platforms": ["PlayStation 2", "Xbox", "PC"],
+      "modes": ["Single-player", "Multiplayer"],
+      "engine": null,
+      "metacritic": 71,
+      "plot": "On the poisoned battlefields of Nu Earth, a genetically engineered blue-skinned soldier is the sole survivor of a massacre in which his entire squad was betrayed and slaughtered by one of their own commanders. Carrying the digitised personalities of his fallen comrades in his rifle, helmet, and backpack, he goes AWOL and fights through the Nort army using cover, stealth, and his comrades' skills to hunt down the traitor."
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "region": "NA",
+    "releaseDate": "2005-11-22",
+    "title": "Kameo: Elements of Power",
+    "hints": {
+      "publisher": ["Microsoft Game Studios"],
+      "developer": ["Rare"],
+      "genre": ["Action-Adventure", "Platform"],
+      "platforms": ["Xbox 360"],
+      "modes": ["Single-player", "Co-op"],
+      "engine": null,
+      "metacritic": 79,
+      "plot": "When the troll king Thorn storms the Elemental Realm and captures the elemental warriors who guard it, a young sprite inherits their powers and must rescue them. Her own sister, who has sided with Thorn out of ambition, stands in her way as she explores forests, deserts, and fortresses, transforming into captured monsters whose abilities solve puzzles and turn the tide of real-time battles."
+    }
+  }
+  ,
 {
   "date": "2026-11-28",
   "region": "EU",
