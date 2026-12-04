@@ -1,4 +1,86 @@
 [
+  [
+  {
+    "date": "2026-12-08",
+    "region": "NA",
+    "releaseDate": "2008-02-26",
+    "title": "Turning Point: Fall of Liberty",
+    "hints": {
+      "publisher": ["Codemasters"],
+      "developer": ["Spark Unlimited"],
+      "genre": ["First-Person Shooter"],
+      "platforms": ["PlayStation 3", "Xbox 360", "PC"],
+      "modes": ["Single-player", "Multiplayer"],
+      "engine": "Unreal Engine 3",
+      "metacritic": 42,
+      "plot": "In an alternate history where Winston Churchill was killed in a 1931 car accident, Nazi Germany won the Second World War's early campaigns and launches a massive invasion of the United States in the 1950s. An ordinary New York construction worker named Dan Carson, with no military background, is pulled into the resistance and fights through occupied Manhattan against Nazi soldiers and walkers as the invasion tightens its grip."
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "region": "NA",
+    "releaseDate": "2007-10-30",
+    "title": "TimeShift",
+    "hints": {
+      "publisher": ["Sierra Entertainment"],
+      "developer": ["Saber Interactive"],
+      "genre": ["First-Person Shooter"],
+      "platforms": ["Xbox 360", "PC"],
+      "modes": ["Single-player", "Multiplayer"],
+      "engine": "Saber3D Engine",
+      "metacritic": 70,
+      "plot": "When a scientist named Dr. Aiden Krone steals a prototype suit and makes a reckless jump through the space-time continuum, he reshapes history into a bleak alternate reality in which he rules as a tyrant. A pursuing agent wearing the second prototype suit gains the power to slow, stop, and rewind the world around him, and must fight through a rain-soaked city of Krone's soldiers to undo the damage and restore the original timeline."
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "region": "NA",
+    "releaseDate": "2009-05-19",
+    "title": "Bionic Commando",
+    "hints": {
+      "publisher": ["Capcom"],
+      "developer": ["Grin"],
+      "genre": ["Action-Adventure", "Third-Person Shooter"],
+      "platforms": ["PlayStation 3", "Xbox 360"],
+      "modes": ["Single-player", "Multiplayer"],
+      "engine": "Diesel Engine",
+      "metacritic": 71,
+      "plot": "Five years after a war with the Imperials, soldier Nathan Spencer is betrayed by the government he served, imprisoned for crimes he didn't commit, and sentenced to death. When a terrorist group destroys the city of Ascension, he is released and given back his bionic arm, which he uses to swing, grapple, and hurl objects through the ruins as he hunts for the people responsible — and for the truth about his past."
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "region": "NA",
+    "releaseDate": "2011-06-21",
+    "title": "Shadows of the Damned",
+    "hints": {
+      "publisher": ["Electronic Arts"],
+      "developer": ["Grasshopper Manufacture"],
+      "genre": ["Third-Person Shooter", "Action-Adventure"],
+      "platforms": ["PlayStation 3", "Xbox 360"],
+      "modes": ["Single-player"],
+      "engine": "Unreal Engine 3",
+      "metacritic": 76,
+      "plot": "A tattooed Mexican demon hunter named Garcia Hotspur descends into the underworld to rescue his girlfriend Paula after the demon lord Fleming kidnaps her and drags her to hell. Accompanied by a wisecracking floating skull named Johnson, who transforms into a torch, pistol, and shotgun, Garcia fights through grotesque, twisted landscapes against demons and bizarre bosses to confront the demon who took her."
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "region": "NA",
+    "releaseDate": "2008-03-25",
+    "title": "Dark Sector",
+    "hints": {
+      "publisher": ["D3Publisher"],
+      "developer": ["Digital Extremes"],
+      "genre": ["Third-Person Shooter"],
+      "platforms": ["PlayStation 3", "Xbox 360"],
+      "modes": ["Single-player", "Multiplayer"],
+      "engine": "Evolution Engine",
+      "metacritic": 72,
+      "plot": "A black-ops operative named Hayden Tenno is sent into a decaying Eastern European city to eliminate a rogue agent hiding a deadly Cold War secret. After being infected by a mysterious virus that mutates his arm, Hayden gains inhuman abilities, including a returning three-bladed throwing weapon, and must fight through soldiers and infected horrors to find the source of the outbreak."
+    }
+  }
+],
   {
     "date": "2026-11-29",
     "region": "NA",
