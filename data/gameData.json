@@ -1,5 +1,69 @@
 [
   {
+    "date": "2026-12-12",
+    "region": "JP",
+    "releaseDate": "2006-12-07",
+    "title": "Blue Dragon",
+    "hints": {
+      "publisher": ["Microsoft Game Studios"],
+      "developer": ["Mistwalker", "Artoon"],
+      "genre": ["JRPG"],
+      "platforms": ["Xbox 360"],
+      "modes": ["Single-player"],
+      "engine": null,
+      "metacritic": 79,
+      "plot": "Every year for the past decade, a strange purple cloud has appeared in the sky, bringing misfortune to the world — until a young boy named Shu and his friends are attacked by a monstrous being called Nene who is sweeping across the land in a massive land-ship. Each of the heroes possesses a shadow creature that mirrors their master's movements, and together they set off across the world to defeat the evil ruler and reveal the truth behind the clouds."
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "region": "WW",
+    "releaseDate": "2019-09-10",
+    "title": "GreedFall",
+    "hints": {
+      "publisher": ["Focus Home Interactive"],
+      "developer": ["Spiders"],
+      "genre": ["Action RPG"],
+      "platforms": ["PlayStation 4", "Xbox One", "PC"],
+      "modes": ["Single-player"],
+      "engine": "Silk Engine",
+      "metacritic": 72,
+      "plot": "In a 17th-century-inspired world, a deadly plague called the malichor is ravaging the Old Continent, and a young diplomat named De Sardet is sent to the newly discovered, magic-filled island of Teer Fradee in search of a cure. Caught between rival colonial factions and the island's native tribes, the player uses diplomacy, deception, or combat to navigate political intrigue, forge alliances, and uncover the secrets of the island that may save — or doom — both worlds."
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "region": "PAL",
+    "releaseDate": "2010-11-11",
+    "title": "Sonic Colors",
+    "hints": {
+      "publisher": ["Sega"],
+      "developer": ["Sonic Team", "Dimps"],
+      "genre": ["Platform"],
+      "platforms": ["Wii", "Nintendo DS"],
+      "modes": ["Single-player", "Co-op"],
+      "engine": null,
+      "metacritic": 78,
+      "plot": "Rumours spread that the mad scientist Dr. Eggman has built an interstellar amusement park orbiting the hedgehog hero's home planet, where he is imprisoning an alien race called the Wisps for their colourful energy. Accompanied by a small Wisp named Yacker, the speedy blue hedgehog races through the park's themed worlds, using the Wisps' powers to rescue them and put a stop to the scientist's plan to enslave them and take over the universe."
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "region": "WW",
+    "releaseDate": "2018-06-05",
+    "title": "Vampyr",
+    "hints": {
+      "publisher": ["Focus Home Interactive"],
+      "developer": ["Dontnod Entertainment"],
+      "genre": ["Action RPG"],
+      "platforms": ["PlayStation 4", "Xbox One", "PC"],
+      "modes": ["Single-player"],
+      "engine": "Unreal Engine 4",
+      "metacritic": 70,
+      "plot": "In 1918 London, amid the Spanish flu epidemic, a respected blood-transfusion specialist named Dr. Jonathan Reid wakes up transformed into a vampire with no memory of how it happened. Torn between his Hippocratic oath and an overwhelming thirst for blood, he must treat the city's sick, decide which citizens to feed on, and uncover who turned him, as his choices shape the fate of entire districts."
+    }
+  },
+  {
     "date": "2026-12-08",
     "region": "NA",
     "releaseDate": "2008-02-26",
