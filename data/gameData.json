@@ -1,5 +1,69 @@
 [
   {
+    "date": "2026-12-16",
+    "region": "NA",
+    "releaseDate": "2006-11-19",
+    "title": "Red Steel",
+    "hints": {
+      "publisher": ["Ubisoft"],
+      "developer": ["Ubisoft Paris"],
+      "genre": ["First-Person Shooter"],
+      "platforms": ["Wii"],
+      "modes": ["Single-player", "Multiplayer"],
+      "engine": "Unreal Engine 2",
+      "metacritic": 63,
+      "plot": "An American bodyguard named Scott Monroe sees his Japanese fiancée's father — a yakuza boss — murdered by a rival gang during a meeting, and his fiancée kidnapped. Armed with firearms and a katana he must learn to wield through lessons from sword masters, Scott travels from Los Angeles to Tokyo's criminal underworld, shooting and slashing his way through yakuza strongholds to rescue her."
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "region": "NA",
+    "releaseDate": "2010-02-23",
+    "title": "Deadly Premonition",
+    "hints": {
+      "publisher": ["Ignition Entertainment"],
+      "developer": ["Access Games"],
+      "genre": ["Survival Horror", "Action-Adventure"],
+      "platforms": ["Xbox 360"],
+      "modes": ["Single-player"],
+      "engine": null,
+      "metacritic": 68,
+      "plot": "FBI Special Agent Francis York Morgan arrives in the remote logging town of Greenvale to investigate the grisly murder of a young woman, killed in a ritual that resembles a series of unsolved killings elsewhere. Chatting to an imaginary friend named Zach, Morgan interviews eccentric locals, explores the town's open world, and survives supernatural attacks as he hunts the elusive Raincoat Killer."
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "region": "NA",
+    "releaseDate": "2012-08-14",
+    "title": "Darksiders II",
+    "hints": {
+      "publisher": ["THQ"],
+      "developer": ["Vigil Games"],
+      "genre": ["Action RPG", "Hack and Slash"],
+      "platforms": ["PlayStation 3", "Xbox 360", "PC"],
+      "modes": ["Single-player"],
+      "engine": "Phoenix Engine",
+      "metacritic": 83,
+      "plot": "When his brother War is blamed for wiping out humanity and triggering the Apocalypse, the horseman Death sets out to clear his name by restoring the human race. His quest takes him across a series of vast realms, from ancient kingdoms to the Lands of the Dead, where he gathers powerful gear, makes dangerous deals, and confronts the corruption spreading through creation, all in search of the Tree of Life."
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "region": "NA",
+    "releaseDate": "2012-06-12",
+    "title": "Lollipop Chainsaw",
+    "hints": {
+      "publisher": ["Warner Bros. Interactive Entertainment"],
+      "developer": ["Grasshopper Manufacture"],
+      "genre": ["Hack and Slash", "Action-Adventure"],
+      "platforms": ["PlayStation 3", "Xbox 360"],
+      "modes": ["Single-player"],
+      "engine": "Unreal Engine 3",
+      "metacritic": 70,
+      "plot": "On her eighteenth birthday, cheerleader and zombie hunter Juliet Starling arrives at her high school to meet her boyfriend, only to find the campus overrun by the undead. To save him from being fully turned, she decapitates him and keeps his talking head attached to her waist, then wields a chainsaw to carve through hordes of zombies and the five rock-themed lords who summoned them."
+    }
+  },
+  {
     "date": "2026-12-12",
     "region": "JP",
     "releaseDate": "2006-12-07",
