@@ -1,5 +1,69 @@
 [
   {
+    "date": "2026-12-20",
+    "region": "EU",
+    "releaseDate": "2007-05-09",
+    "title": "Two Worlds",
+    "hints": {
+      "publisher": ["TopWare Interactive"],
+      "developer": ["Reality Pump"],
+      "genre": ["Action RPG"],
+      "platforms": ["PC", "Xbox 360"],
+      "modes": ["Single-player", "Multiplayer"],
+      "engine": null,
+      "metacritic": 65,
+      "plot": "A lone mercenary, widowed and desperate, sets out across the continent of Antaloor to rescue his twin sister, who has been abducted by the followers of the tyrant Gandohar and is the key to freeing the orcs' dark god. Roaming a huge open world, the hero joins or opposes rival factions, levels up through skills and magic cards, and carves out his own path as Gandohar's armies close in on the land."
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "region": "EU",
+    "releaseDate": "2009-10-02",
+    "title": "Risen",
+    "hints": {
+      "publisher": ["Deep Silver"],
+      "developer": ["Piranha Bytes"],
+      "genre": ["Action RPG"],
+      "platforms": ["PC", "Xbox 360"],
+      "modes": ["Single-player"],
+      "engine": "Genome Engine",
+      "metacritic": 77,
+      "plot": "After a violent storm destroys his ship, a nameless sailor washes up on the shore of a volcanic island where ancient ruins have begun to rise from the earth and monsters roam the wilderness. Torn between three factions — the Inquisition's order, the bandits in the swamp, and the mages' scholars — the survivor must earn their trust and uncover the secrets of the temples that threaten to unleash the power of the Titans."
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "region": "NA",
+    "releaseDate": "2008-02-05",
+    "title": "Turok",
+    "hints": {
+      "publisher": ["Touchstone Games"],
+      "developer": ["Propaganda Games"],
+      "genre": ["First-Person Shooter"],
+      "platforms": ["PlayStation 3", "Xbox 360"],
+      "modes": ["Single-player", "Multiplayer"],
+      "engine": "Unreal Engine 3",
+      "metacritic": 69,
+      "plot": "A former black-ops commando named Joseph, now a member of an elite Special Forces squad, is dispatched to a distant planet to capture a rogue war criminal and his private army. After their ship is shot down, the squad is ambushed, and Joseph must fight with a combat knife and a deadly arsenal against both soldiers and prehistoric predators across the planet's jungles and ruins."
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "region": "NA",
+    "releaseDate": "2008-11-18",
+    "title": "Sonic Unleashed",
+    "hints": {
+      "publisher": ["Sega"],
+      "developer": ["Sonic Team"],
+      "genre": ["Platform", "Beat 'em up"],
+      "platforms": ["Xbox 360", "Wii", "PlayStation 2"],
+      "modes": ["Single-player"],
+      "engine": "Hedgehog Engine",
+      "metacritic": 60,
+      "plot": "After the mad scientist Dr. Eggman uses a powerful laser to shatter the planet into pieces and release an ancient evil called Dark Gaia, the blue hedgehog hero is stripped of his Chaos Emeralds and cursed to transform into a furry, clawed Werehog every night. Accompanied by a small creature named Chip, he travels the world's reassembling continents — speeding through daytime stages and brawling through nighttime ones — to restore the planet before it is destroyed."
+    }
+  },
+  {
     "date": "2026-12-16",
     "region": "NA",
     "releaseDate": "2006-11-19",
